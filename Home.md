@@ -1,14 +1,12 @@
 # IntuneLogWatch
 
 **A macOS application for analyzing Microsoft Intune logs with human-readable insights**
-
 ![IntuneLogWatch App Icon](images/app-icon.png)
-
 ---
 
 ## Overview
 
-IntuneLogWatch is a specialized macOS tool designed for IT administrators to analyze Microsoft Intune logs. It transforms complex log files into an easy-to-understand interface, making it simple to track policy deployments, troubleshoot sync issues, and understand device management activities.
+IntuneLogWatch is a specialized macOS tool designed for IT administrators to analyze Microsoft Intune macOS logs. It transforms complex log files into an easy-to-understand interface, making it simple to track policy deployments, troubleshoot sync issues, and understand device management activities.
 
 ![Main Interface Screenshot](images/main-interface.png)
 
@@ -25,15 +23,15 @@ IntuneLogWatch is a specialized macOS tool designed for IT administrators to ana
 
 ### 🔍 **Smart Log Analysis**
 - Automatically correlates events by Policy ID (GUID)
-- Shows app installation types (PKG/DMG)
-- Displays policy intents (Required/Available/Uninstall)
-- Identifies script execution contexts (root/user)
+- Shows Started/Completed/Duration
+- Click the clipboard icon to copy the GUID to search in the Intune console
 
 ![Policy Details View](images/policy-details.png)
 
 ### 📋 **Policy Information Bubbles**
 Visual indicators for quick identification:
 - **App Type**: PKG or DMG installations
+- **Script Type**: SCRIPT or ATTR
 - **Intent**: Required, Available, or Uninstall
 - **Context**: Root or User execution for scripts
 
@@ -57,9 +55,7 @@ Visual indicators for quick identification:
 ### Download Options
 1. **GitHub Releases**: Download the latest `.dmg` file from [Releases](../../releases)
 2. **Direct Install**: Drag IntuneLogWatch.app to Applications folder
-
 ![Installation Process](images/installation.png)
-
 ---
 
 ## Getting Started
@@ -70,9 +66,7 @@ When you first launch IntuneLogWatch, it automatically:
 2. Loads logs from `/Library/Logs/Microsoft/Intune`
 3. Combines multiple rollover files chronologically
 4. Displays analysis results immediately
-
 ![Auto Loading Process](images/auto-loading.png)
-
 ### Opening External Log Files
 For analyzing logs from other devices:
 1. Click **"Open Log File..."** button or use `⌘O`
@@ -107,7 +101,6 @@ Policy details include:
 Detailed view options:
 - **Timeline View**: Chronological log entries with visual timeline
 - **Raw Logs View**: Original log format for technical analysis
-- **Auto-scroll**: Returns to top when selecting new policies
 
 ![Log Details Views](images/log-details.png)
 
@@ -115,7 +108,7 @@ Detailed view options:
 
 ## Side-by-Side Comparison
 
-### Multi-Tab Support
+### Multi-Tab or Multi-Window Support
 - Open multiple log files simultaneously
 - Each tab shows the log source (filename or "Local Intune Logs")
 - Compare sync behaviors across different devices or time periods
