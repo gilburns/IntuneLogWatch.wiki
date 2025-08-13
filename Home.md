@@ -1,6 +1,7 @@
 # IntuneLogWatch
 
 **A macOS application for analyzing Microsoft Intune logs with human-readable insights**
+
 ![IntuneLogWatch App Icon](images/app-icon.png)
 ---
 
