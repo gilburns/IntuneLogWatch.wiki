@@ -169,7 +169,7 @@ IntuneLogWatch validates log files and shows clear error messages for:
 ## FAQs
 
 ### Why can't I see the Line of Business app deployments in these logs?
-	Line of Business (LOB) applications are delivered via MDM commands, and not via the Intune Daemon. To find information about those deployments, review the system logs or the installer logs.
+Line of Business (LOB) applications are delivered via MDM commands, and not via the Intune Daemon. To find information about those deployments, review the system logs or the installer logs.
 
 ---
 
