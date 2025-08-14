@@ -54,7 +54,7 @@ Visual indicators for quick identification:
 - Device enrolled in **Microsoft Intune** (for local log analysis)
 
 ### Download Options
-1. **GitHub Releases**: Download the latest `.dmg` file from [Releases](../../releases)
+1. **GitHub Releases**: Download the latest `.dmg` file from [Releases](../releases)
 2. **Direct Install**: Drag IntuneLogWatch.app to Applications folder
 ![Installation Process](images/installation.png)
 ---
