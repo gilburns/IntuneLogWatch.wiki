@@ -178,7 +178,6 @@ Line of Business (LOB) applications are delivered via MDM commands, and not via 
 
 ### Getting Help
 - **Issues**: Report bugs or request features on [GitHub Issues](../issues)
-- **Discussions**: Ask questions in [GitHub Discussions](../discussions)
 - **Documentation**: Check this wiki for detailed guidance
 
 ### Log Collection for Support
