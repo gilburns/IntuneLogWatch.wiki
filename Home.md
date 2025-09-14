@@ -135,6 +135,8 @@ Detailed view options:
 - Click the copy icon next to any Policy ID
 - Instantly copies the GUID to clipboard
 - Useful for correlation with Intune admin portal
+- Option+Click will copy the Graph Explorer URL for use in the portal or scripts
+- Control+Click will provide an Intune Portal URL to edit or view the object
 
 ![Copy Policy ID](images/copy-policy-id.png)
 
