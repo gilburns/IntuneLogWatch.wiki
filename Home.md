@@ -105,6 +105,12 @@ Detailed view options:
 
 ![Log Details Views](images/log-details.png)
 
+### Error Information (Log Details Pane)
+Detailed view options:
+- **Highlighted Error Info**: If errors are detected in a policy, they will be highlighted.
+- **Clickable Error Info**: Clicking the Info symbol will reveal the details and provide recommendations 
+
+![Log Details Views](images/app-error-info.png)
 ---
 
 ## Side-by-Side Comparison
