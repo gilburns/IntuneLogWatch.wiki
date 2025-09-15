@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Troubleshooting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Troubleshooting"
             }
           }
         ]
@@ -171,12 +171,18 @@
   },
   "active": "efb4cd9448ef9539",
   "lastOpenFiles": [
+    "Interface-Guide.md",
+    "Installation-and-Setup.md",
+    "Features-and-Analysis.md",
+    "Home.md",
+    "CLAUDE.md.tmp.45538.1757895084192",
+    "Troubleshooting.md",
+    "CLAUDE.md",
     "images/app-error-info.png.sb-4f001278-yuCAi3",
     "IntuneLogWatch-CLI-Guide.md",
     "images/app-error-info.png",
     "images/app-error-reference.png.sb-4f001278-ho3C41",
     "images/app-error-reference.png",
-    "Home.md",
     "images/analysis-tips.png",
     "images/enrollment-warning.png",
     "images/three-pane-interface.png",
@@ -191,7 +197,6 @@
     "images/auto-loading.png.sb-c0318c93-1Vv1ur",
     "images/policy-list.png.sb-c0318c93-RzY5Yb",
     "images/app-icons.png.sb-c0318c93-jl7yrW",
-    "images",
-    "untitled folder"
+    "images"
   ]
 }
