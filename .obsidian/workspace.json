@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Troubleshooting.md",
+                "file": "Interface-Guide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Troubleshooting"
+              "title": "Interface-Guide"
             }
           }
         ]
@@ -171,12 +171,23 @@
   },
   "active": "efb4cd9448ef9539",
   "lastOpenFiles": [
-    "Interface-Guide.md",
     "Installation-and-Setup.md",
-    "Features-and-Analysis.md",
+    "Interface-Guide.md",
+    "images/policy-details.png.sb-4f001278-Ukh2Cv",
+    "images/policy-list.png.sb-4f001278-No8Uas",
     "Home.md",
-    "CLAUDE.md.tmp.45538.1757895084192",
+    "images/auto-loading.png.sb-4f001278-mAUwny",
+    "images/main-interface.png",
+    "images/log-details-modal.png",
+    "images/main-interface.png.sb-4f001278-TWlDxh",
+    "images/log-details.png",
+    "Features-and-Analysis.md",
+    "images/footer-logo.png",
+    "images/log-details-modal.png.sb-4f001278-IFBxP8",
+    "images/sync-events.png",
+    "images/three-pane-interface.png",
     "Troubleshooting.md",
+    "CLAUDE.md.tmp.45538.1757895084192",
     "CLAUDE.md",
     "images/app-error-info.png.sb-4f001278-yuCAi3",
     "IntuneLogWatch-CLI-Guide.md",
@@ -185,18 +196,7 @@
     "images/app-error-reference.png",
     "images/analysis-tips.png",
     "images/enrollment-warning.png",
-    "images/three-pane-interface.png",
-    "images/log-details.png",
     "images/footer-logo.png.sb-c0318c93-88Kh1P",
-    "images/footer-logo.png",
-    "images/app-icon copy.png",
-    "images/app-icon.png.sb-c0318c93-Xjkprw",
-    "images/invalid-log-warning.png.sb-c0318c93-LQwIRf",
-    "images/invalid-log-warning.png",
-    "images/log-details-modal.png",
-    "images/auto-loading.png.sb-c0318c93-1Vv1ur",
-    "images/policy-list.png.sb-c0318c93-RzY5Yb",
-    "images/app-icons.png.sb-c0318c93-jl7yrW",
-    "images"
+    "images/app-icon.png.sb-c0318c93-Xjkprw"
   ]
 }
