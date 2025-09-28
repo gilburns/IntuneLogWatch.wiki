@@ -15,6 +15,8 @@ IntuneLogWatch supports full keyboard navigation, allowing you to efficiently an
 | **←**            | Move to previous pane                      |
 | **Enter/Return** | View policy log details                    |
 | **⌘←/⌘→**        | Navigate log entries (in log detail sheet) |
+| **⌘C**           | Copy message field (in log detail sheet)   |
+| **⌃C**           | Copy raw log line (in log detail sheet)    |
 | **Esc**          | Close log detail sheet                     |
 
 ## File Operations
@@ -43,6 +45,8 @@ IntuneLogWatch has three main areas you can navigate between:
 ### 4. Log Entry Detail View
 When viewing detailed log entries for a policy:
 - **⌘← / ⌘→** - Navigate between individual log entries
+- **⌘C** - Copy the message field of the current log entry
+- **⌃C** - Copy the raw log line of the current log entry
 - **Esc** - Close the detail view and return to the policy list
 
 ## Workflow Examples
@@ -62,7 +66,8 @@ When viewing detailed log entries for a policy:
 ### Reviewing Policy Log Entries
 1. Select a policy and press **Enter** to open detailed logs
 2. Use **⌘← / ⌘→** to navigate between different log entries
-3. Press **Esc** to close the detail view when finished
+3. Use **⌘C** to copy the message text or **⌃C** to copy the raw log line
+4. Press **Esc** to close the detail view when finished
 
 ### Quick File Operations
 1. Press **⌘O** to open a new log file
@@ -92,8 +97,9 @@ When viewing detailed log entries for a policy:
 3. **Press Enter often** - View detailed logs for any policy that shows issues
 4. **Navigate with ←/→** - Quickly move between sync events and their policies
 5. **Use ⌘← / ⌘→ in detail views** - Browse through multiple log entries without closing the view
-6. **Remember Esc** - Quick way to close detail views and return to your analysis
-7. **Combine shortcuts** - Use ⌘R then arrow keys to quickly analyze fresh logs
+6. **Copy what you need** - Use ⌘C for readable messages or ⌃C for complete raw log data
+7. **Remember Esc** - Quick way to close detail views and return to your analysis
+8. **Combine shortcuts** - Use ⌘R then arrow keys to quickly analyze fresh logs
 
 ## System Requirements
 
