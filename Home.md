@@ -46,6 +46,7 @@ Visual indicators for quick identification:
 - **[Installation & Setup](Installation-and-Setup)** - System requirements, download options, and installation process
 - **[Interface Guide](Interface-Guide)** - Understanding the three-pane layout and navigation
 - **[Features & Analysis](Features-and-Analysis)** - Advanced features, comparison tools, and export options
+- **[Keyboard Navigation](Keyboard-Navigation)** - Power users can navigate most of the interface without mouse clicks
 
 ### 🛠 **Support & Troubleshooting**
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions

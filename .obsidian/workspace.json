@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Interface-Guide.md",
+                "file": "Keyboard-Navigation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Interface-Guide"
+              "title": "Keyboard-Navigation"
             }
           }
         ]
@@ -171,17 +171,19 @@
   },
   "active": "efb4cd9448ef9539",
   "lastOpenFiles": [
-    "Installation-and-Setup.md",
     "Interface-Guide.md",
+    "Features-and-Analysis.md",
+    "Home.md",
+    "Keyboard-Navigation.md",
+    "IntuneLogWatch-CLI-Guide.md",
+    "Installation-and-Setup.md",
     "images/policy-details.png.sb-4f001278-Ukh2Cv",
     "images/policy-list.png.sb-4f001278-No8Uas",
-    "Home.md",
     "images/auto-loading.png.sb-4f001278-mAUwny",
     "images/main-interface.png",
     "images/log-details-modal.png",
     "images/main-interface.png.sb-4f001278-TWlDxh",
     "images/log-details.png",
-    "Features-and-Analysis.md",
     "images/footer-logo.png",
     "images/log-details-modal.png.sb-4f001278-IFBxP8",
     "images/sync-events.png",
@@ -190,7 +192,6 @@
     "CLAUDE.md.tmp.45538.1757895084192",
     "CLAUDE.md",
     "images/app-error-info.png.sb-4f001278-yuCAi3",
-    "IntuneLogWatch-CLI-Guide.md",
     "images/app-error-info.png",
     "images/app-error-reference.png.sb-4f001278-ho3C41",
     "images/app-error-reference.png",
