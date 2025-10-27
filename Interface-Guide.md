@@ -14,7 +14,7 @@ IntuneLogWatch uses a three-pane interface designed to provide a logical flow fr
 
 ## Left Pane: Sync Events
 
-The left pane displays chronological sync events with key information at a glance.
+The left pane displays chronological events with key information at a glance.
 
 IntuneLogWatch reads the log file and can show you Sync Events and Recurring Events, or both in a combined timeline.
 
