@@ -18,6 +18,9 @@ IntuneLogWatch supports full keyboard navigation, allowing you to efficiently an
 | **⌘C**           | Copy message field (in log detail sheet)   |
 | **⌃C**           | Copy raw log line (in log detail sheet)    |
 | **Esc**          | Close log detail sheet                     |
+| **⌘1**           | All Events                                 |
+| **⌘2**           | Sync Events                                |
+| **⌘3**           | Recurring Events                           |
 
 ## File Operations
 
@@ -95,11 +98,12 @@ When viewing detailed log entries for a policy:
 1. **Start with ⌘F** - Jump straight to search when looking for specific policies
 2. **Use arrow keys liberally** - They work in all lists and are faster than scrolling
 3. **Press Enter often** - View detailed logs for any policy that shows issues
-4. **Navigate with ←/→** - Quickly move between sync events and their policies
-5. **Use ⌘← / ⌘→ in detail views** - Browse through multiple log entries without closing the view
-6. **Copy what you need** - Use ⌘C for readable messages or ⌃C for complete raw log data
-7. **Remember Esc** - Quick way to close detail views and return to your analysis
-8. **Combine shortcuts** - Use ⌘R then arrow keys to quickly analyze fresh logs
+4. **Filter the Event list** - Use **⌘1** through **⌘3** to select the choices in the event type picker
+5. **Navigate with ←/→** - Quickly move between sync events and their policies
+6. **Use ⌘← / ⌘→ in detail views** - Browse through multiple log entries without closing the view
+7. **Copy what you need** - Use ⌘C for readable messages or ⌃C for complete raw log data
+8. **Remember Esc** - Quick way to close detail views and return to your analysis
+9. **Combine shortcuts** - Use ⌘R then arrow keys to quickly analyze fresh logs
 
 ## System Requirements
 

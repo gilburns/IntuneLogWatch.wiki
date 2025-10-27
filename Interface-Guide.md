@@ -16,6 +16,20 @@ IntuneLogWatch uses a three-pane interface designed to provide a logical flow fr
 
 The left pane displays chronological sync events with key information at a glance.
 
+IntuneLogWatch reads the log file and can show you Sync Events and Recurring Events, or both in a combined timeline.
+
+Click the picker or use the keyboard to filter the events view.
+
+**Command Key Filtering:**
+
+- Command + 1 = All Events
+- Command + 2 = Sync Events
+- Command + 3 = Recurring Events
+
+You can also choose to sort the event list in ascending or descending evert order.
+
+Also available is information about the **Enrollment Status** and the **Network Connectivity**.
+
 ![Sync Events List](images/sync-events.png)
 
 ### Event Information
