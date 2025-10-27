@@ -18,7 +18,7 @@ The left pane displays chronological events with key information at a glance.
 
 IntuneLogWatch reads the log file and can show you Sync Events and Recurring Events, or both in a combined timeline.
 
-Click the picker or use the keyboard to filter the events view.
+Click the picker or use the keyboard to filter the events view. (Your selection is remembered in user defaults and used the next time you launch IntuneLogWatch)
 
 **Command Key Filtering:**
 

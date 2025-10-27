@@ -11,10 +11,14 @@
             "id": "5ae954011d85fe05",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Interface-Guide.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Interface-Guide"
             }
           }
         ]
@@ -167,12 +171,15 @@
   },
   "active": "5ae954011d85fe05",
   "lastOpenFiles": [
+    "Installation-and-Setup.md",
+    "Interface-Guide.md",
+    "images/sync-events.png.sb-4f001278-8umG0I",
+    "images/sync-events.png",
+    "images/main-interface copy.png",
+    "Home.md",
     "Keyboard-Navigation.md",
     "Troubleshooting.md",
     "Features-and-Analysis.md",
-    "Installation-and-Setup.md",
-    "Interface-Guide.md",
-    "Home.md",
     "images/sync-events.png.sb-4f001278-y3YlvC",
     "IntuneLogWatch-CLI-Guide.md",
     "images/policy-details.png.sb-4f001278-Ukh2Cv",
@@ -184,7 +191,6 @@
     "images/log-details.png",
     "images/footer-logo.png",
     "images/log-details-modal.png.sb-4f001278-IFBxP8",
-    "images/sync-events.png",
     "images/three-pane-interface.png",
     "CLAUDE.md.tmp.45538.1757895084192",
     "CLAUDE.md",
@@ -192,8 +198,6 @@
     "images/app-error-info.png",
     "images/app-error-reference.png.sb-4f001278-ho3C41",
     "images/app-error-reference.png",
-    "images/analysis-tips.png",
-    "images/enrollment-warning.png",
-    "images/footer-logo.png.sb-c0318c93-88Kh1P"
+    "images/analysis-tips.png"
   ]
 }
