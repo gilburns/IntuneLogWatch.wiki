@@ -131,6 +131,7 @@ Double-click any log entry for complete information:
 
 ### Search and Filter
 - **Global Search**: Find specific text across all log entries
+- **Event Filtering**: Filter events by type.
 - **Policy Filtering**: Filter by policy type, status, or name
 - **Date Range**: Limit analysis to specific time periods
 - **Error Focus**: Show only failed or warning policies
