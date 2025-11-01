@@ -11,14 +11,12 @@
             "id": "5ae954011d85fe05",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Interface-Guide.md",
-                "mode": "source",
-                "source": false
+                "file": "images/analysis-tips.png"
               },
-              "icon": "lucide-file",
-              "title": "Interface-Guide"
+              "icon": "lucide-image",
+              "title": "analysis-tips"
             }
           }
         ]
@@ -171,11 +169,21 @@
   },
   "active": "5ae954011d85fe05",
   "lastOpenFiles": [
-    "Installation-and-Setup.md",
+    "images/app-error-info.png",
+    "images/app-error-reference.png",
+    "images/app-icon.png",
+    "images/app-icons.png",
+    "images/auto-loading.png",
+    "images/copy-policy-id.png",
+    "images/enrollment-warning.png",
+    "images/file-dialog.png",
+    "images/footer-logo.png",
+    "images/installation.png",
+    "images/invalid-log-warning.png",
     "Interface-Guide.md",
+    "images/copy-policy-id.png.sb-5cf46cb7-XzECE0",
+    "Installation-and-Setup.md",
     "images/sync-events.png.sb-4f001278-8umG0I",
-    "images/sync-events.png",
-    "images/main-interface copy.png",
     "Home.md",
     "Keyboard-Navigation.md",
     "Troubleshooting.md",
@@ -185,19 +193,10 @@
     "images/policy-details.png.sb-4f001278-Ukh2Cv",
     "images/policy-list.png.sb-4f001278-No8Uas",
     "images/auto-loading.png.sb-4f001278-mAUwny",
-    "images/main-interface.png",
-    "images/log-details-modal.png",
     "images/main-interface.png.sb-4f001278-TWlDxh",
-    "images/log-details.png",
-    "images/footer-logo.png",
     "images/log-details-modal.png.sb-4f001278-IFBxP8",
-    "images/three-pane-interface.png",
     "CLAUDE.md.tmp.45538.1757895084192",
     "CLAUDE.md",
-    "images/app-error-info.png.sb-4f001278-yuCAi3",
-    "images/app-error-info.png",
-    "images/app-error-reference.png.sb-4f001278-ho3C41",
-    "images/app-error-reference.png",
-    "images/analysis-tips.png"
+    "images/app-error-info.png.sb-4f001278-yuCAi3"
   ]
 }
