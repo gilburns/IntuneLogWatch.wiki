@@ -8,7 +8,7 @@
 
 IntuneLogWatch uses a three-pane interface designed to provide a logical flow from high-level sync events down to detailed log analysis.
 
-![Three Pane Interface](images/three-pane-interface.png)
+![Three Pane Interface](three-pane-interface.png)
 
 ---
 
@@ -22,15 +22,15 @@ Click the picker or use the keyboard to filter the events view. (Your selection 
 
 **Command Key Filtering:**
 
-- Command + 1 = All Events
-- Command + 2 = Sync Events
-- Command + 3 = Recurring Events
+- Command + 1 = Sync Events
+- Command + 2 = Recurring Events
+- Command + 3 = Health Events
 
-You can also choose to sort the event list in ascending or descending evert order.
+You can also choose to sort the event list in ascending (Command + Up Arrow ) or descending (Command + Down Arrow) evert order.
 
 Also available is information about the **Enrollment Status** and the **Network Connectivity**.
 
-![Sync Events List](images/sync-events.png)
+![Sync Events List](sync-events.png)
 
 ### Event Information
 Each sync event shows:
@@ -51,9 +51,9 @@ Each sync event shows:
 
 ## Center Pane: Policy List
 
-The center pane shows all policies that were processed during the selected sync event.
+The center pane shows all policies that were processed during the selectwed sync event.
 
-![Policy List View](images/policy-list.png)
+![Policy List View](policy-list.png)
 
 ### Policy Information
 
@@ -62,7 +62,7 @@ The center pane shows all policies that were processed during the selected sync 
 - **System Icons**: Generic icons for system policies and scripts
 - **Fallback Icons**: Default icons when app icons aren't available
 
-![App Icons Display](images/app-icons.png)
+![App Icons Display](app-icons.png)
 
 #### Policy Details
 - **Policy Names**: Application names or script descriptions
@@ -72,7 +72,7 @@ The center pane shows all policies that were processed during the selected sync 
 #### Policy Bubbles
 Visual indicators for quick identification:
 
-![Policy Bubbles](images/policy-bubbles.png)
+![Policy Bubbles](policy-bubbles.png)
 
 - **App Type**: PKG or DMG installations
 - **Script Type**: SCRIPT or ATTR (attribute scripts)
@@ -107,13 +107,31 @@ The right pane provides detailed information about the selected policy, with two
 
 ### Policy ID Management
 - **Copy Icon**: Click to copy Policy ID (GUID) to clipboard
-- **Option+Click**: Copy Graph Explorer URL for API access
-- **Control+Click**: Copy Intune Portal URL for direct editing
+- **Right Click**: Contextual Menu with additional options
+	- Copy Policy ID (Same as the click option)
+	- Copy Graph API URL
+	- Copy Intune Portal URL
+	- Open Intune Portal URL
 
-![Copy Policy ID](images/copy-policy-id.png)
+![Copy Policy ID](copy-policy-id.png)
+
+### Policy ID Click
+- **Clickable Policy ID**: Click to be taken directly to the policy in the Intune console.
+![Copy Policy ID](click-policy-id.png)
+
+### Policy Actions
+![Copy Policy ID](policy-actions.png)
+
+- ![Action Reveal](images/action-reveal-finder.png) **Reveal in Finder**: Available for App installations.
+- ![Action Reveal](images/action-pkg-inspect.png) **Inspect PKG Receipt**: Available for App policies installed via PKG.
+- ![Action Reveal](images/action-export-pdf.png) **Export Event to PDF**: Export this event to a PDF.
+- ![Action Reveal](images/action-export-log.png)  **Export Event to Log**: Export this event to a Log file.
+- ![Action Reveal](images/action-view-entries.png) **View Entry Details**: View or copy the event details.
+- ![Action Reveal](images/action-clip-event.png) **Clip Event to Library**: Click to save the even to your Clip Library.
+
+ ** Any buttons that are Grayed out are unavailable action items for the current policy.
 
 ---
-
 ## Error Information
 
 When errors are detected in policies, they are highlighted with additional context.
@@ -131,7 +149,29 @@ When errors are detected in policies, they are highlighted with additional conte
 - **Related Logs**: Connected log entries that provide context
 
 ---
+## Bottom drawer: Quick Actions
+Click once anywhere on the drawer to reveal the quick action buttons. Mouse away from the drawer and it will automatically close.
 
+![Log Details Views](images/bottom-drawer.png)
+- **Intune Logs**: Open the Intune logs folder located here: '/Library/Logs/Microsoft/Intune/'
+- **Clip Library**: Open the Clip Library window
+- **Error Codes**: Open the Error Codes Reference window
+- **Wiki**: Open the IntuneLogWatch main wiki page on GitHub
+- **Release Notes**: Open the IntuneLogWatch release note page on GitHub
+- **Graph Explorer**: Open the Microsoft Graph Explorer page to lookup or manage policies
+
+---
+## App Appearance: System/Light/Dark
+Choose the appearance of the IntuneLogWatcher application. The default appearance is "System" where the application look defaults to the current system setting.
+
+You will find this setting on the View menu. **View -> Appearance ->**
+
+Choose "Light" or "Dark" to override the default appearance.
+
+
+![Apperance](images/appearance-controls.png)
+
+---
 ## Navigation Tips
 
 ### Keyboard Shortcuts
@@ -167,6 +207,12 @@ Double-click any log entry to view complete details in a modal window.
 - **Context**: Related log entries before and after
 
 ---
+
+## Quick Look Preview
+Now includes a Quick Look Extension to preview content of .ilwclip files. These are the files you create when saving a log event to your Clip Library.
+
+![Quick Look Preview](images/quick-look-preview.png)
+This is an easy way to preview the content of the file before importing, or launching the IntuneLogWatch application.
 
 ## Navigation
 

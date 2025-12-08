@@ -6,7 +6,7 @@
 
 ## System Requirements
 
-- **macOS 13.5** or later
+- **macOS 14.5** or later
 - Device enrolled in **Microsoft Intune** (for local log analysis)
 
 ---

@@ -42,12 +42,11 @@ IntuneLogWatch supports opening multiple log files simultaneously for comprehens
 
 IntuneLogWatch provides multiple ways to copy and use Policy IDs for administrative tasks.
 
-![Copy Policy ID](images/copy-policy-id.png)
+![Copy Policy ID](copy-policy-id.png)
 
 #### Copy Options
 - **Standard Click**: Copy Policy ID (GUID) to clipboard
-- **Option+Click**: Copy Graph Explorer URL for API access and scripting
-- **Control+Click**: Copy Intune Portal URL for direct policy editing
+- **Right Click**: Contextual menu with additional options
 
 #### Administrative Uses
 - **Support Tickets**: Include Policy IDs in support requests for faster resolution

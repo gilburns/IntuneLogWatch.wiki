@@ -14,7 +14,7 @@ IntuneLogWatch supports full keyboard navigation, allowing you to efficiently an
 | **→**            | Move to next pane                          |
 | **←**            | Move to previous pane                      |
 | **Enter/Return** | View policy log details                    |
-| **⌘←/⌘→**        | Navigate log entries (in log detail sheet) |
+| **⌘\[   ⌘\]**    | Navigate log entries (in log detail sheet) |
 | **⌘C**           | Copy message field (in log detail sheet)   |
 | **⌃C**           | Copy raw log line (in log detail sheet)    |
 | **Esc**          | Close log detail sheet                     |
@@ -47,7 +47,7 @@ IntuneLogWatch has three main areas you can navigate between:
 
 ### 4. Log Entry Detail View
 When viewing detailed log entries for a policy:
-- **⌘← / ⌘→** - Navigate between individual log entries
+- **⌘\[ / ⌘\]** - Navigate between individual log entries
 - **⌘C** - Copy the message field of the current log entry
 - **⌃C** - Copy the raw log line of the current log entry
 - **Esc** - Close the detail view and return to the policy list

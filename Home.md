@@ -1,4 +1,4 @@
-# IntuneLogWatch
+# IntuneLogWatch v2
 
 **A macOS application for analyzing Microsoft Intune logs with human-readable insights**
 
@@ -10,7 +10,7 @@
 
 IntuneLogWatch is a specialized macOS tool designed for IT administrators to analyze Microsoft Intune macOS logs. It transforms complex log files into an easy-to-understand interface, making it simple to track policy deployments, troubleshoot sync issues, and understand device management activities.
 
-![Main Interface Screenshot](images/main-interface.png)
+![Main Interface Screenshot](main-interface.png)
 
 ---
 
@@ -47,6 +47,8 @@ Visual indicators for quick identification:
 - **[Interface Guide](Interface-Guide)** - Understanding the three-pane layout and navigation
 - **[Features & Analysis](Features-and-Analysis)** - Advanced features, comparison tools, and export options
 - **[Keyboard Navigation](Keyboard-Navigation)** - Power users can navigate most of the interface without mouse clicks
+- **[Clip Library](Clip-Library)** - Allows you to save, organize, and manage important policy execution events
+- **[All Logs View](All-Log-Entries-View)** - Provides a comprehensive, unified view of every log entry
 
 ### 🛠 **Support & Troubleshooting**
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions

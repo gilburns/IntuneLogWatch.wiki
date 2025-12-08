@@ -11,15 +11,30 @@
             "id": "5ae954011d85fe05",
             "type": "leaf",
             "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clip-Library.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Clip-Library"
+            }
+          },
+          {
+            "id": "3ee023fc1a0abcc1",
+            "type": "leaf",
+            "state": {
               "type": "image",
               "state": {
-                "file": "images/analysis-tips.png"
+                "file": "images/bottom-drawer.png"
               },
               "icon": "lucide-image",
-              "title": "analysis-tips"
+              "title": "bottom-drawer"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -167,36 +182,45 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "5ae954011d85fe05",
+  "active": "3ee023fc1a0abcc1",
   "lastOpenFiles": [
-    "images/app-error-info.png",
-    "images/app-error-reference.png",
-    "images/app-icon.png",
-    "images/app-icons.png",
-    "images/auto-loading.png",
-    "images/copy-policy-id.png",
-    "images/enrollment-warning.png",
-    "images/file-dialog.png",
-    "images/footer-logo.png",
-    "images/installation.png",
-    "images/invalid-log-warning.png",
-    "Interface-Guide.md",
-    "images/copy-policy-id.png.sb-5cf46cb7-XzECE0",
-    "Installation-and-Setup.md",
-    "images/sync-events.png.sb-4f001278-8umG0I",
-    "Home.md",
-    "Keyboard-Navigation.md",
-    "Troubleshooting.md",
+    "Clip-Library.md",
     "Features-and-Analysis.md",
-    "images/sync-events.png.sb-4f001278-y3YlvC",
-    "IntuneLogWatch-CLI-Guide.md",
-    "images/policy-details.png.sb-4f001278-Ukh2Cv",
-    "images/policy-list.png.sb-4f001278-No8Uas",
-    "images/auto-loading.png.sb-4f001278-mAUwny",
-    "images/main-interface.png.sb-4f001278-TWlDxh",
-    "images/log-details-modal.png.sb-4f001278-IFBxP8",
-    "CLAUDE.md.tmp.45538.1757895084192",
+    "images/save-clip-button.png.sb-90adb5dd-JHko8e",
+    "Installation-and-Setup.md",
+    "images/save-clip-button.png",
+    "images/quick-look-preview.png",
+    "Interface-Guide.md",
+    "images/action-view-entries.png",
+    "images/action-reveal-finder.png",
+    "images/action-pkg-inspect.png",
+    "images/action-export-pdf.png",
+    "images/action-export-log.png",
+    "images/action-clip-event.png",
+    "Keyboard-Navigation.md",
+    "Home.md",
+    "images/quick-look-preview.png.sb-90adb5dd-MJgcv9",
+    "All-Log-Entries-View.md",
+    "images/three-pane-interface.png",
+    "images/sync-events.png",
+    "Troubleshooting.md",
+    "images/clip-edit-mode.png.md",
+    "A-Log-Entries-View.md",
     "CLAUDE.md",
-    "images/app-error-info.png.sb-4f001278-yuCAi3"
+    "images/bottom-drawer.png.sb-90adb5dd-E3N0oa",
+    "images/three-pane-interface.png.sb-90adb5dd-jt2GdE",
+    "v1-Features-and-Analysis.md",
+    "v1-Keyboard-Navigation.md",
+    "V1-Interface-Guide.md",
+    "IntuneLogWatch-CLI-Guide.md",
+    "Features-and-Analysis copy.md",
+    "images/app-icons.png.sb-90adb5dd-nxjzcX",
+    "Interface-Guide copy.md",
+    "Keyboard-Navigation copy.md",
+    "v1",
+    "untitled folder",
+    "images/copy-policy-id.png.sb-5cf46cb7-XzECE0",
+    "images/sync-events.png.sb-4f001278-8umG0I",
+    "images/sync-events.png.sb-4f001278-y3YlvC"
   ]
 }
